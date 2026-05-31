@@ -1,0 +1,112 @@
+.card {
+    position: relative;
+    text-decoration: none;
+    background-color: var(--color-bg);
+    border: 1px solid var(--color-border);
+
+    border-radius: var(--radius-md);
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+
+    height: 100%;
+    cursor: pointer;
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+.favs_icon {
+    position: absolute;
+    z-index: 10;
+    top: var(--spacing-md);
+    right: var(--spacing-md);
+    background-color: var(--color-bg);
+    z-index: 123;
+    border-radius: var(--radius);
+    width: 25px;
+    height: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.favs_icon svg {
+    width: 15px;
+    height: 15px;
+    color: var(--color-text);
+}
+
+
+.active svg {
+    color: var(--color-primary)
+}
+
+.active svg path {
+    fill: var(--color-primary);
+}
+
+.img {
+    width: 100%;
+    height: 170px;
+
+    object-fit: cover;
+
+    display: block;
+
+    flex-shrink: 0;
+}
+
+.content {
+    padding: var(--spacing-md);
+
+    display: flex;
+    flex-direction: column;
+
+    gap: var(--spacing-md);
+
+    flex: 1;
+}
+
+.title {
+    margin: 0;
+    color: var(--color-text);
+    font-size: 1rem;
+    font-weight: 700;
+
+    line-height: 1.4;
+
+    letter-spacing: -0.01em;
+
+    overflow: hidden;
+
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+.byline {
+    margin-top: auto;
+    color: var(--color-text);
+    font-size: 0.8rem;
+    opacity: 0.7;
+
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 1;
+
+    overflow: hidden;
+}
